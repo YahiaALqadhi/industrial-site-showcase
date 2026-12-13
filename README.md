@@ -5,6 +5,22 @@ A full-stack corporate website and content-management platform for an industrial
 **Live production website:** https://pblmtd.com
 **Repository purpose:** Independent source-code showcase for professional portfolio review. It is **not** the production repository and is not connected to the production deployment or database.
 
+## Screenshots
+
+Selected screenshots of the public industrial website and administration dashboard.
+
+| Home Page | About Us |
+|:---:|:---:|
+| [![Home Page](docs/screenshots/home.webp)](docs/screenshots/home.webp) | [![About Us](docs/screenshots/about.webp)](docs/screenshots/about.webp) |
+
+| Products | Services |
+|:---:|:---:|
+| [![Products](docs/screenshots/products.webp)](docs/screenshots/products.webp) | [![Services](docs/screenshots/services.webp)](docs/screenshots/services.webp) |
+
+| Contact | Admin Dashboard |
+|:---:|:---:|
+| [![Contact](docs/screenshots/contact.webp)](docs/screenshots/contact.webp) | [![Admin Dashboard](docs/screenshots/dashboard.webp)](docs/screenshots/dashboard.webp) |
+
 ## My Role
 
 Designed and developed the web application end-to-end, including the public website, Laravel backend, administration features, database schema, authentication and access control, production deployment, and ongoing maintenance.
